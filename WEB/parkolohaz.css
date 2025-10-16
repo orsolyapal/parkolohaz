@@ -1,3 +1,31 @@
 body{
     background-color: #bbbbbb;
 }
+
+.bg-primary {
+    background-color: #1abc9c;
+}
+
+@media (min-width: 768px) {
+  .szolgaltatasok-item {
+    width: 30%;
+  }
+}
+@media (min-width: 992px) {
+  .szolgaltatasok-item {
+    width: 30%;
+  }
+}
+@media (min-width: 1200px) {
+  .szolgaltatasok-item {
+    width: 30%;
+  }
+}
+
+#rolunk-felirat {
+    font-size: 42px;
+    border: 1px solid white;
+    text-align: center;
+    padding: 10px;
+}
+
